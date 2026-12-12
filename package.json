@@ -1,6 +1,6 @@
 {
   "name": "dsh-model-aliases",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "为 DeepSeek Harness 提供持久化模型别名、别名选择器和设置页面",
   "type": "module",
@@ -29,6 +29,9 @@
     "README.md",
     "assets/*.png"
   ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"

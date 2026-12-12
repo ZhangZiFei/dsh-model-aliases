@@ -11,7 +11,8 @@
 - Client 在输入框工具行提供别名选择器，与原生“模型 / 推理等级”控件并存；
 - 所有模型选择必须继续经过 DSH 原生 `ModelDirectory.select()` 链路。
 
-当前兼容目标为 DeepSeek Harness `0.2.0-rc.2`。
+当前兼容目标为 DeepSeek Harness `0.3.0-rc.1`：`package.json` 的 `engines.dsh` 是唯一的版本门禁，
+存在时 DSH 忽略 `peerDependencies` 里的 `@deepseek-ai/dsh-*` 范围（那些范围仍停留在 0.2 时代）。
 
 ## 语言与实现原则
 
